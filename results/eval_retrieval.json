@@ -1,0 +1,570 @@
+{
+  "n_queries": 20,
+  "top_k": 4,
+  "hit_at_1": 0.85,
+  "recall_at_4": 1.0,
+  "mrr": 0.925,
+  "per_query": [
+    {
+      "query": "What is Retrieval-Augmented Generation?",
+      "relevant_doc_ids": [
+        "01_rag_fundamentals"
+      ],
+      "hit@1": true,
+      "recall@4": true,
+      "first_relevant_rank": 1,
+      "rr": 1.0,
+      "top_results": [
+        {
+          "source": "corpus/01_rag_fundamentals.md",
+          "score": 0.4931870872152333
+        },
+        {
+          "source": "corpus/02_embeddings_and_retrieval.md",
+          "score": 0.10634294724269198
+        },
+        {
+          "source": "corpus/02_embeddings_and_retrieval.md",
+          "score": 0.04948481124665408
+        },
+        {
+          "source": "corpus/01_rag_fundamentals.md",
+          "score": 0.043167714958617556
+        }
+      ]
+    },
+    {
+      "query": "What are the four stages of a RAG pipeline?",
+      "relevant_doc_ids": [
+        "01_rag_fundamentals"
+      ],
+      "hit@1": true,
+      "recall@4": true,
+      "first_relevant_rank": 1,
+      "rr": 1.0,
+      "top_results": [
+        {
+          "source": "corpus/01_rag_fundamentals.md",
+          "score": 0.19420103311673642
+        },
+        {
+          "source": "corpus/01_rag_fundamentals.md",
+          "score": 0.14022022459670702
+        },
+        {
+          "source": "corpus/02_embeddings_and_retrieval.md",
+          "score": 0.04274139562545269
+        },
+        {
+          "source": "corpus/01_rag_fundamentals.md",
+          "score": 0.03684629223136645
+        }
+      ]
+    },
+    {
+      "query": "When should I use RAG instead of fine-tuning?",
+      "relevant_doc_ids": [
+        "01_rag_fundamentals",
+        "05_decision_framework"
+      ],
+      "hit@1": true,
+      "recall@4": true,
+      "first_relevant_rank": 1,
+      "rr": 1.0,
+      "top_results": [
+        {
+          "source": "corpus/01_rag_fundamentals.md",
+          "score": 0.14287757795638759
+        },
+        {
+          "source": "corpus/05_decision_framework.md",
+          "score": 0.13408745867173336
+        },
+        {
+          "source": "corpus/05_decision_framework.md",
+          "score": 0.13044761123712925
+        },
+        {
+          "source": "corpus/05_decision_framework.md",
+          "score": 0.10501191378140963
+        }
+      ]
+    },
+    {
+      "query": "How does RAG ground generation in retrieved context?",
+      "relevant_doc_ids": [
+        "01_rag_fundamentals"
+      ],
+      "hit@1": true,
+      "recall@4": true,
+      "first_relevant_rank": 1,
+      "rr": 1.0,
+      "top_results": [
+        {
+          "source": "corpus/01_rag_fundamentals.md",
+          "score": 0.301308564988299
+        },
+        {
+          "source": "corpus/01_rag_fundamentals.md",
+          "score": 0.17241008736815822
+        },
+        {
+          "source": "corpus/01_rag_fundamentals.md",
+          "score": 0.0633411957746776
+        },
+        {
+          "source": "corpus/02_embeddings_and_retrieval.md",
+          "score": 0.0563564211388833
+        }
+      ]
+    },
+    {
+      "query": "What is hybrid retrieval?",
+      "relevant_doc_ids": [
+        "02_embeddings_and_retrieval"
+      ],
+      "hit@1": true,
+      "recall@4": true,
+      "first_relevant_rank": 1,
+      "rr": 1.0,
+      "top_results": [
+        {
+          "source": "corpus/02_embeddings_and_retrieval.md",
+          "score": 0.13919500532745202
+        },
+        {
+          "source": "corpus/02_embeddings_and_retrieval.md",
+          "score": 0.09964296221562756
+        },
+        {
+          "source": "corpus/01_rag_fundamentals.md",
+          "score": 0.07690294290630455
+        },
+        {
+          "source": "corpus/01_rag_fundamentals.md",
+          "score": 0.074266451610123
+        }
+      ]
+    },
+    {
+      "query": "How does re-ranking improve RAG?",
+      "relevant_doc_ids": [
+        "02_embeddings_and_retrieval"
+      ],
+      "hit@1": false,
+      "recall@4": true,
+      "first_relevant_rank": 2,
+      "rr": 0.5,
+      "top_results": [
+        {
+          "source": "corpus/01_rag_fundamentals.md",
+          "score": 0.05755820665656958
+        },
+        {
+          "source": "corpus/02_embeddings_and_retrieval.md",
+          "score": 0.05137963468890232
+        },
+        {
+          "source": "corpus/01_rag_fundamentals.md",
+          "score": 0.05075240419520996
+        },
+        {
+          "source": "corpus/05_decision_framework.md",
+          "score": 0.03810130946757162
+        }
+      ]
+    },
+    {
+      "query": "Why does chunking strategy matter for retrieval?",
+      "relevant_doc_ids": [
+        "02_embeddings_and_retrieval"
+      ],
+      "hit@1": true,
+      "recall@4": true,
+      "first_relevant_rank": 1,
+      "rr": 1.0,
+      "top_results": [
+        {
+          "source": "corpus/02_embeddings_and_retrieval.md",
+          "score": 0.16204653247307127
+        },
+        {
+          "source": "corpus/02_embeddings_and_retrieval.md",
+          "score": 0.11542780229243554
+        },
+        {
+          "source": "corpus/01_rag_fundamentals.md",
+          "score": 0.05669129712595578
+        },
+        {
+          "source": "corpus/03_lora_explained.md",
+          "score": 0.04551979624140406
+        }
+      ]
+    },
+    {
+      "query": "What is query rewriting in RAG?",
+      "relevant_doc_ids": [
+        "02_embeddings_and_retrieval"
+      ],
+      "hit@1": true,
+      "recall@4": true,
+      "first_relevant_rank": 1,
+      "rr": 1.0,
+      "top_results": [
+        {
+          "source": "corpus/02_embeddings_and_retrieval.md",
+          "score": 0.11273811004314319
+        },
+        {
+          "source": "corpus/05_decision_framework.md",
+          "score": 0.055973549155866685
+        },
+        {
+          "source": "corpus/01_rag_fundamentals.md",
+          "score": 0.04002129277357563
+        },
+        {
+          "source": "corpus/01_rag_fundamentals.md",
+          "score": 0.037221417271133865
+        }
+      ]
+    },
+    {
+      "query": "What is LoRA and how does it work?",
+      "relevant_doc_ids": [
+        "03_lora_explained"
+      ],
+      "hit@1": false,
+      "recall@4": true,
+      "first_relevant_rank": 2,
+      "rr": 0.5,
+      "top_results": [
+        {
+          "source": "corpus/04_qlora_quantization.md",
+          "score": 0.1325463528931614
+        },
+        {
+          "source": "corpus/03_lora_explained.md",
+          "score": 0.09404086068353136
+        },
+        {
+          "source": "corpus/04_qlora_quantization.md",
+          "score": 0.07256451427955152
+        },
+        {
+          "source": "corpus/04_qlora_quantization.md",
+          "score": 0.059768330857695263
+        }
+      ]
+    },
+    {
+      "query": "How are LoRA matrices A and B initialized?",
+      "relevant_doc_ids": [
+        "03_lora_explained"
+      ],
+      "hit@1": true,
+      "recall@4": true,
+      "first_relevant_rank": 1,
+      "rr": 1.0,
+      "top_results": [
+        {
+          "source": "corpus/03_lora_explained.md",
+          "score": 0.16431258442430355
+        },
+        {
+          "source": "corpus/03_lora_explained.md",
+          "score": 0.12598082801549737
+        },
+        {
+          "source": "corpus/04_qlora_quantization.md",
+          "score": 0.04293323409783259
+        },
+        {
+          "source": "corpus/04_qlora_quantization.md",
+          "score": 0.04144299335860788
+        }
+      ]
+    },
+    {
+      "query": "What layers does LoRA target in a transformer?",
+      "relevant_doc_ids": [
+        "03_lora_explained"
+      ],
+      "hit@1": true,
+      "recall@4": true,
+      "first_relevant_rank": 1,
+      "rr": 1.0,
+      "top_results": [
+        {
+          "source": "corpus/03_lora_explained.md",
+          "score": 0.14811589629964
+        },
+        {
+          "source": "corpus/04_qlora_quantization.md",
+          "score": 0.10101214559842178
+        },
+        {
+          "source": "corpus/03_lora_explained.md",
+          "score": 0.09163376687542142
+        },
+        {
+          "source": "corpus/03_lora_explained.md",
+          "score": 0.07166752539183499
+        }
+      ]
+    },
+    {
+      "query": "How does merging LoRA adapters work at inference?",
+      "relevant_doc_ids": [
+        "03_lora_explained"
+      ],
+      "hit@1": true,
+      "recall@4": true,
+      "first_relevant_rank": 1,
+      "rr": 1.0,
+      "top_results": [
+        {
+          "source": "corpus/03_lora_explained.md",
+          "score": 0.1432824097745314
+        },
+        {
+          "source": "corpus/04_qlora_quantization.md",
+          "score": 0.10728339401679554
+        },
+        {
+          "source": "corpus/03_lora_explained.md",
+          "score": 0.09658776953513867
+        },
+        {
+          "source": "corpus/03_lora_explained.md",
+          "score": 0.052201318196487836
+        }
+      ]
+    },
+    {
+      "query": "What is QLoRA?",
+      "relevant_doc_ids": [
+        "04_qlora_quantization"
+      ],
+      "hit@1": true,
+      "recall@4": true,
+      "first_relevant_rank": 1,
+      "rr": 1.0,
+      "top_results": [
+        {
+          "source": "corpus/04_qlora_quantization.md",
+          "score": 0.23806390149015427
+        },
+        {
+          "source": "corpus/04_qlora_quantization.md",
+          "score": 0.08940078203253175
+        },
+        {
+          "source": "corpus/04_qlora_quantization.md",
+          "score": 0.0555290161606779
+        },
+        {
+          "source": "corpus/01_rag_fundamentals.md",
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "query": "What is NF4 quantization?",
+      "relevant_doc_ids": [
+        "04_qlora_quantization"
+      ],
+      "hit@1": true,
+      "recall@4": true,
+      "first_relevant_rank": 1,
+      "rr": 1.0,
+      "top_results": [
+        {
+          "source": "corpus/04_qlora_quantization.md",
+          "score": 0.3246058832665311
+        },
+        {
+          "source": "corpus/01_rag_fundamentals.md",
+          "score": 0.0
+        },
+        {
+          "source": "corpus/01_rag_fundamentals.md",
+          "score": 0.0
+        },
+        {
+          "source": "corpus/01_rag_fundamentals.md",
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "query": "What are paged optimizers?",
+      "relevant_doc_ids": [
+        "04_qlora_quantization"
+      ],
+      "hit@1": true,
+      "recall@4": true,
+      "first_relevant_rank": 1,
+      "rr": 1.0,
+      "top_results": [
+        {
+          "source": "corpus/04_qlora_quantization.md",
+          "score": 0.12172720622494919
+        },
+        {
+          "source": "corpus/01_rag_fundamentals.md",
+          "score": 0.0
+        },
+        {
+          "source": "corpus/01_rag_fundamentals.md",
+          "score": 0.0
+        },
+        {
+          "source": "corpus/01_rag_fundamentals.md",
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "query": "What GPU memory is needed for QLoRA?",
+      "relevant_doc_ids": [
+        "04_qlora_quantization"
+      ],
+      "hit@1": true,
+      "recall@4": true,
+      "first_relevant_rank": 1,
+      "rr": 1.0,
+      "top_results": [
+        {
+          "source": "corpus/04_qlora_quantization.md",
+          "score": 0.27285288327132157
+        },
+        {
+          "source": "corpus/04_qlora_quantization.md",
+          "score": 0.2192257903998774
+        },
+        {
+          "source": "corpus/04_qlora_quantization.md",
+          "score": 0.188051588220499
+        },
+        {
+          "source": "corpus/04_qlora_quantization.md",
+          "score": 0.02549322395486249
+        }
+      ]
+    },
+    {
+      "query": "When should I fine-tune instead of using RAG?",
+      "relevant_doc_ids": [
+        "05_decision_framework"
+      ],
+      "hit@1": false,
+      "recall@4": true,
+      "first_relevant_rank": 2,
+      "rr": 0.5,
+      "top_results": [
+        {
+          "source": "corpus/01_rag_fundamentals.md",
+          "score": 0.11392713608637497
+        },
+        {
+          "source": "corpus/05_decision_framework.md",
+          "score": 0.10195460438812667
+        },
+        {
+          "source": "corpus/01_rag_fundamentals.md",
+          "score": 0.10041833534820353
+        },
+        {
+          "source": "corpus/04_qlora_quantization.md",
+          "score": 0.07734245575605633
+        }
+      ]
+    },
+    {
+      "query": "What is knowledge distillation via synthetic data?",
+      "relevant_doc_ids": [
+        "05_decision_framework"
+      ],
+      "hit@1": true,
+      "recall@4": true,
+      "first_relevant_rank": 1,
+      "rr": 1.0,
+      "top_results": [
+        {
+          "source": "corpus/05_decision_framework.md",
+          "score": 0.21295752686124844
+        },
+        {
+          "source": "corpus/01_rag_fundamentals.md",
+          "score": 0.04849606839879433
+        },
+        {
+          "source": "corpus/01_rag_fundamentals.md",
+          "score": 0.023465468175960878
+        },
+        {
+          "source": "corpus/04_qlora_quantization.md",
+          "score": 0.022094979134803367
+        }
+      ]
+    },
+    {
+      "query": "Why evaluate before changing a RAG system?",
+      "relevant_doc_ids": [
+        "05_decision_framework"
+      ],
+      "hit@1": true,
+      "recall@4": true,
+      "first_relevant_rank": 1,
+      "rr": 1.0,
+      "top_results": [
+        {
+          "source": "corpus/05_decision_framework.md",
+          "score": 0.07385348794831205
+        },
+        {
+          "source": "corpus/01_rag_fundamentals.md",
+          "score": 0.05755820665656958
+        },
+        {
+          "source": "corpus/01_rag_fundamentals.md",
+          "score": 0.05075240419520996
+        },
+        {
+          "source": "corpus/05_decision_framework.md",
+          "score": 0.03810130946757162
+        }
+      ]
+    },
+    {
+      "query": "What is the right order: prompt engineering, RAG, or fine-tuning?",
+      "relevant_doc_ids": [
+        "05_decision_framework"
+      ],
+      "hit@1": true,
+      "recall@4": true,
+      "first_relevant_rank": 1,
+      "rr": 1.0,
+      "top_results": [
+        {
+          "source": "corpus/05_decision_framework.md",
+          "score": 0.2546617323183754
+        },
+        {
+          "source": "corpus/05_decision_framework.md",
+          "score": 0.22151028981942394
+        },
+        {
+          "source": "corpus/02_embeddings_and_retrieval.md",
+          "score": 0.17254018298771417
+        },
+        {
+          "source": "corpus/01_rag_fundamentals.md",
+          "score": 0.09654516592723209
+        }
+      ]
+    }
+  ]
+}
