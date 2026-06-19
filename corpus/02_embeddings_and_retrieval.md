@@ -1,0 +1,12 @@
+# Vector Embeddings and Retrieval Quality
+
+An embedding maps a piece of text to a fixed-length vector such that semantically similar text ends up close together in vector space. Modern embedding models (e.g. OpenAI's text-embedding-3 family, Cohere embed, Voyage AI, or open-source models like BGE and E5) are trained with contrastive objectives so that a query and its relevant passage land near each other, while unrelated text lands far apart.
+
+Retrieval quality depends on more than just the embedding model. Key levers:
+
+- **Chunking strategy**: chunks that are too large dilute the embedding (a vector averaged across many unrelated ideas retrieves poorly); chunks that are too small lose context. Semantic chunking (splitting on natural section boundaries rather than fixed token counts) usually outperforms naive fixed-size splitting.
+- **Hybrid retrieval**: combining a sparse lexical method (BM25 or TF-IDF) with dense embeddings catches both exact keyword matches (product codes, error strings, proper nouns) and semantic matches (paraphrases, synonyms). Pure dense retrieval often underperforms on rare tokens that the embedding model has seen too infrequently to represent well.
+- **Re-ranking**: a cheap first-pass retriever (e.g. TF-IDF or a small embedding model) pulls a wider candidate set (e.g. top 50), and a more expensive cross-encoder re-ranker scores each candidate against the query directly, reordering for the final top-k. This two-stage approach is significantly more accurate than relying on a single retrieval pass, because cross-encoders model query-document interaction directly rather than comparing independently-computed vectors.
+- **Query rewriting**: short or ambiguous user queries can be expanded or rewritten (using the LLM itself) into a more retrieval-friendly form before the embedding step.
+
+A common engineering mistake is treating retrieval as a solved component and spending all tuning effort on the prompt or the generation model. In practice, retrieval failures (the right chunk was never fetched) are unrecoverable by the generator - no amount of prompt engineering helps if the necessary fact was never placed in context. Evaluating retrieval in isolation (recall@k against a labeled query set) before evaluating the full pipeline is a more reliable debugging strategy.
