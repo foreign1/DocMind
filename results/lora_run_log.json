@@ -1,0 +1,9 @@
+{
+  "trainable_params": 3316,
+  "total_params": 630388,
+  "trainable_pct": 0.526,
+  "base_final_loss": 0.022565655410289764,
+  "lora_final_loss": 0.021721679717302322,
+  "before_lora_sample": "Q: What is QLoRA?\nA: QLoRA extends LoRA by quantizing the frozen base model to 4-bit precision before training the adapters, drambl, icamama",
+  "after_lora_sample": "Q: What is QLoRA?\nA: QLoRA extends LoRA by quantizing the frozen base model to 4-bit precision before training the adapters, dramamblllllibl"
+}
