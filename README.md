@@ -2,13 +2,13 @@
 
 A self-contained AI engineering project demonstrating **Retrieval-Augmented Generation**, **synthetic fine-tuning data generation**, and **LoRA implemented from scratch** — covering the full loop from corpus ingestion through model adapter training, with real measured output from a CPU-only environment.
 
-> Built as a senior AI engineering portfolio project. Every result below is real measured output, not illustrative text.
+> I built this as a portfolio project. But the code is near production-ready (I documented what I'd change in production at the bottom of this README). Every result below is real measured output, not illustrative text.
 
 ---
 
 ## What This Is and Why It's Structured This Way
 
-Senior AI roles require three things to be demonstrably true: you understand **RAG pipeline design**, you understand **fine-tuning mechanics** (not just calling a library), and you can make sound **architectural trade-offs**. This project addresses all three directly.
+Building advanced AI systems ultimately comes down to a few core competencies: understanding RAG pipeline design, understanding how fine-tuning works beneath the abstraction layer, and making sound architectural trade-offs based on real-world constraints. This project addresses all three directly.
 
 The corpus is a set of five technical documents covering RAG, embeddings, LoRA, QLoRA, and the decision framework for choosing between them. The system then uses those documents as both the retrieval target and the subject matter for its own fine-tuning pipeline — so the domain content itself doubles as proof of subject-matter depth.
 
